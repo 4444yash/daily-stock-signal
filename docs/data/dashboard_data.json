@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-11-27T21:52:54Z",
- "as_of": "2026-11-26",
+ "generated_at_utc": "2026-12-01T03:40:09Z",
+ "as_of": "2026-12-01",
  "config": {
   "prob_threshold": 0.65,
   "cost_pct": 0.15,
@@ -49,7 +49,7 @@
   "expectancy": 32.28,
   "profit_factor": 8.68,
   "realized_return_pct": 40.9,
-  "unrealized_pct": 39.02,
+  "unrealized_pct": 41.89,
   "max_drawdown_pct": -3.14,
   "best": 149.93,
   "worst": -10.56,
@@ -64,19 +64,19 @@
    "signal_date": "2026-10-09",
    "entry_date": "2026-10-10",
    "entry_price": 197.11,
-   "latest_price": 250.4,
-   "latest_date": "2026-11-27",
+   "latest_price": 240.44,
+   "latest_date": "2026-12-01",
    "current_stop": 219.42,
    "peak_price": 254.99,
    "prob": 0.7927,
-   "unrealized_pct": 27.04,
-   "day_change_pct": 3.03,
-   "stop_distance_pct": 12.37,
+   "unrealized_pct": 21.98,
+   "day_change_pct": 0.0,
+   "stop_distance_pct": 8.74,
    "locked_pct": 11.32,
    "risk_state": "Profit locked",
-   "drawdown_from_peak_pct": -1.8,
-   "r_multiple": 1.93,
-   "days_held": 48
+   "drawdown_from_peak_pct": -5.71,
+   "r_multiple": 1.57,
+   "days_held": 52
   },
   {
    "symbol": "PGIL",
@@ -86,19 +86,19 @@
    "signal_date": "2026-09-23",
    "entry_date": "2026-09-24",
    "entry_price": 1300.8,
-   "latest_price": 1440.6,
-   "latest_date": "2026-11-27",
-   "current_stop": 1241.73,
+   "latest_price": 1525.8,
+   "latest_date": "2026-12-01",
+   "current_stop": 1279.35,
    "peak_price": 1535.0,
    "prob": 0.8423,
-   "unrealized_pct": 10.75,
-   "day_change_pct": 1.12,
-   "stop_distance_pct": 13.8,
-   "locked_pct": -4.54,
+   "unrealized_pct": 17.3,
+   "day_change_pct": 0.0,
+   "stop_distance_pct": 16.15,
+   "locked_pct": -1.65,
    "risk_state": "At risk",
-   "drawdown_from_peak_pct": -6.15,
-   "r_multiple": 0.57,
-   "days_held": 64
+   "drawdown_from_peak_pct": -0.6,
+   "r_multiple": 0.91,
+   "days_held": 68
   },
   {
    "symbol": "VIJAYA",
@@ -108,19 +108,19 @@
    "signal_date": "2026-11-18",
    "entry_date": "2026-11-19",
    "entry_price": 1533.6,
-   "latest_price": 1552.5,
-   "latest_date": "2026-11-27",
+   "latest_price": 1573.6,
+   "latest_date": "2026-12-01",
    "current_stop": 1389.06,
    "peak_price": 1659.2,
    "prob": 0.6625,
-   "unrealized_pct": 1.23,
-   "day_change_pct": -2.18,
-   "stop_distance_pct": 10.53,
+   "unrealized_pct": 2.61,
+   "day_change_pct": 0.0,
+   "stop_distance_pct": 11.73,
    "locked_pct": -9.42,
    "risk_state": "At risk",
-   "drawdown_from_peak_pct": -6.43,
-   "r_multiple": 0.08,
-   "days_held": 8
+   "drawdown_from_peak_pct": -5.16,
+   "r_multiple": 0.17,
+   "days_held": 12
   }
  ],
  "live": {
@@ -1058,10 +1058,19 @@
     "signals_taken": 0,
     "exits": 0,
     "open_positions": 3
+   },
+   {
+    "date": "2026-12-01",
+    "scanned": 156,
+    "errors": 0,
+    "triggers": 0,
+    "signals_taken": 0,
+    "exits": 0,
+    "open_positions": 3
    }
   ],
-  "total_runs": 99,
-  "logged_runs": 77,
+  "total_runs": 100,
+  "logged_runs": 78,
   "first_run": "2026-06-29",
   "total_triggers": 59,
   "total_taken": 5,
@@ -1218,8 +1227,8 @@
     "close_price": 118.96
    }
   ],
-  "last_run": "2026-11-26",
-  "last_run_utc": "2026-11-27T21:52:53Z"
+  "last_run": "2026-12-01",
+  "last_run_utc": "2026-12-01T03:40:09Z"
  },
  "integrity": [
   {
