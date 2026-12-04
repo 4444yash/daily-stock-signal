@@ -11,10 +11,10 @@
       "entry_price": 197.11000061035156,
       "current_stop": 221.45799407958984,
       "initial_stop": 169.53900299072265,
-      "latest_price": 244.77000427246094,
-      "latest_date": "2026-12-03",
+      "latest_price": 244.2,
+      "latest_date": "2026-12-04",
       "peak_price": 254.99000549316406,
-      "prev_price": 247.22999572753906
+      "prev_price": 244.77000427246094
     },
     {
       "symbol": "PGIL",
@@ -26,10 +26,10 @@
       "entry_price": 1300.800048828125,
       "current_stop": 1334.7801147460937,
       "initial_stop": 1054.4800170898438,
-      "latest_price": 1544.5999755859375,
-      "latest_date": "2026-12-03",
+      "latest_price": 1509.4,
+      "latest_date": "2026-12-04",
       "peak_price": 1554.5999755859375,
-      "prev_price": 1533.800048828125
+      "prev_price": 1544.5999755859375
     },
     {
       "symbol": "VIJAYA",
@@ -39,12 +39,12 @@
       "signal_date": "2026-11-18",
       "prob": 0.6625136733055115,
       "entry_price": 1533.5999755859375,
-      "current_stop": 1398.9300415039063,
+      "current_stop": 1431.1300415039063,
       "initial_stop": 1301.5199829101562,
-      "latest_price": 1598.4000244140625,
-      "latest_date": "2026-12-03",
+      "latest_price": 1632.5,
+      "latest_date": "2026-12-04",
       "peak_price": 1659.199951171875,
-      "prev_price": 1564.699951171875
+      "prev_price": 1598.4000244140625
     }
   ]
 }

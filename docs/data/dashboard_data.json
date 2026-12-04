@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-03T15:44:12Z",
+ "generated_at_utc": "2026-12-04T21:26:21Z",
  "as_of": "2026-12-03",
  "config": {
   "prob_threshold": 0.65,
@@ -49,7 +49,7 @@
   "expectancy": 32.28,
   "profit_factor": 8.68,
   "realized_return_pct": 40.9,
-  "unrealized_pct": 47.15,
+  "unrealized_pct": 46.38,
   "max_drawdown_pct": -3.14,
   "best": 149.93,
   "worst": -10.56,
@@ -64,19 +64,19 @@
    "signal_date": "2026-10-09",
    "entry_date": "2026-10-10",
    "entry_price": 197.11,
-   "latest_price": 244.77,
-   "latest_date": "2026-12-03",
+   "latest_price": 244.2,
+   "latest_date": "2026-12-04",
    "current_stop": 221.46,
    "peak_price": 254.99,
    "prob": 0.7927,
-   "unrealized_pct": 24.18,
-   "day_change_pct": -1.0,
-   "stop_distance_pct": 9.52,
+   "unrealized_pct": 23.89,
+   "day_change_pct": -0.23,
+   "stop_distance_pct": 9.31,
    "locked_pct": 12.35,
    "risk_state": "Profit locked",
-   "drawdown_from_peak_pct": -4.01,
-   "r_multiple": 1.73,
-   "days_held": 54
+   "drawdown_from_peak_pct": -4.23,
+   "r_multiple": 1.71,
+   "days_held": 55
   },
   {
    "symbol": "PGIL",
@@ -86,19 +86,19 @@
    "signal_date": "2026-09-23",
    "entry_date": "2026-09-24",
    "entry_price": 1300.8,
-   "latest_price": 1544.6,
-   "latest_date": "2026-12-03",
+   "latest_price": 1509.4,
+   "latest_date": "2026-12-04",
    "current_stop": 1334.78,
    "peak_price": 1554.6,
    "prob": 0.8423,
-   "unrealized_pct": 18.74,
-   "day_change_pct": 0.7,
-   "stop_distance_pct": 13.58,
+   "unrealized_pct": 16.04,
+   "day_change_pct": -2.28,
+   "stop_distance_pct": 11.57,
    "locked_pct": 2.61,
    "risk_state": "Profit locked",
-   "drawdown_from_peak_pct": -0.64,
-   "r_multiple": 0.99,
-   "days_held": 70
+   "drawdown_from_peak_pct": -2.91,
+   "r_multiple": 0.85,
+   "days_held": 71
   },
   {
    "symbol": "VIJAYA",
@@ -108,19 +108,19 @@
    "signal_date": "2026-11-18",
    "entry_date": "2026-11-19",
    "entry_price": 1533.6,
-   "latest_price": 1598.4,
-   "latest_date": "2026-12-03",
-   "current_stop": 1398.93,
+   "latest_price": 1632.5,
+   "latest_date": "2026-12-04",
+   "current_stop": 1431.13,
    "peak_price": 1659.2,
    "prob": 0.6625,
-   "unrealized_pct": 4.23,
-   "day_change_pct": 2.15,
-   "stop_distance_pct": 12.48,
-   "locked_pct": -8.78,
+   "unrealized_pct": 6.45,
+   "day_change_pct": 2.13,
+   "stop_distance_pct": 12.34,
+   "locked_pct": -6.68,
    "risk_state": "At risk",
-   "drawdown_from_peak_pct": -3.66,
-   "r_multiple": 0.28,
-   "days_held": 14
+   "drawdown_from_peak_pct": -1.61,
+   "r_multiple": 0.43,
+   "days_held": 15
   }
  ],
  "live": {
@@ -1081,7 +1081,7 @@
     "date": "2026-12-03",
     "scanned": 156,
     "errors": 0,
-    "triggers": 2,
+    "triggers": 0,
     "signals_taken": 0,
     "exits": 0,
     "open_positions": 3
@@ -1090,22 +1090,10 @@
   "total_runs": 102,
   "logged_runs": 80,
   "first_run": "2026-06-29",
-  "total_triggers": 62,
+  "total_triggers": 60,
   "total_taken": 5,
-  "gate_pass_rate": 8.1,
+  "gate_pass_rate": 8.3,
   "recent_rejected": [
-   {
-    "symbol": "MARSONS",
-    "date": "2026-12-03",
-    "prob": 0.289,
-    "close_price": 173.36
-   },
-   {
-    "symbol": "EMUDHRA",
-    "date": "2026-12-03",
-    "prob": 0.017,
-    "close_price": 402.45
-   },
    {
     "symbol": "REDTAPE",
     "date": "2026-12-02",
@@ -1243,10 +1231,22 @@
     "date": "2026-09-22",
     "prob": 0.2878,
     "close_price": 883.55
+   },
+   {
+    "symbol": "CFF",
+    "date": "2026-09-18",
+    "prob": 0.032,
+    "close_price": 1087.2
+   },
+   {
+    "symbol": "MACPOWER",
+    "date": "2026-09-18",
+    "prob": 0.1282,
+    "close_price": 2104.5
    }
   ],
   "last_run": "2026-12-03",
-  "last_run_utc": "2026-12-03T15:44:12Z"
+  "last_run_utc": "2026-12-04T21:26:20Z"
  },
  "integrity": [
   {
