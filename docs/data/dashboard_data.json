@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-16T21:36:03Z",
- "as_of": "2026-12-16",
+ "generated_at_utc": "2026-12-17T18:15:50Z",
+ "as_of": "2026-12-17",
  "config": {
   "prob_threshold": 0.65,
   "cost_pct": 0.15,
@@ -49,35 +49,13 @@
   "expectancy": 32.28,
   "profit_factor": 8.68,
   "realized_return_pct": 40.9,
-  "unrealized_pct": 48.29,
+  "unrealized_pct": 52.81,
   "max_drawdown_pct": -3.14,
   "best": 149.93,
   "worst": -10.56,
   "avg_hold_days": 76.3
  },
  "open": [
-  {
-   "symbol": "KRISHANA",
-   "batch": "Batch 2",
-   "dropped_from_watchlist": false,
-   "watchlist_note": null,
-   "signal_date": "2026-10-09",
-   "entry_date": "2026-10-10",
-   "entry_price": 197.11,
-   "latest_price": 246.17,
-   "latest_date": "2026-12-16",
-   "current_stop": 229.68,
-   "peak_price": 255.8,
-   "prob": 0.7927,
-   "unrealized_pct": 24.89,
-   "day_change_pct": 1.67,
-   "stop_distance_pct": 6.7,
-   "locked_pct": 16.52,
-   "risk_state": "Profit locked",
-   "drawdown_from_peak_pct": -3.76,
-   "r_multiple": 1.78,
-   "days_held": 67
-  },
   {
    "symbol": "PGIL",
    "batch": "Batch 3",
@@ -86,19 +64,41 @@
    "signal_date": "2026-09-23",
    "entry_date": "2026-09-24",
    "entry_price": 1300.8,
-   "latest_price": 1575.3,
-   "latest_date": "2026-12-16",
-   "current_stop": 1430.43,
+   "latest_price": 1643.8,
+   "latest_date": "2026-12-17",
+   "current_stop": 1433.0,
    "peak_price": 1652.4,
    "prob": 0.8423,
-   "unrealized_pct": 21.1,
-   "day_change_pct": 1.64,
-   "stop_distance_pct": 9.2,
-   "locked_pct": 9.97,
+   "unrealized_pct": 26.37,
+   "day_change_pct": 4.32,
+   "stop_distance_pct": 12.82,
+   "locked_pct": 10.16,
    "risk_state": "Profit locked",
-   "drawdown_from_peak_pct": -4.67,
-   "r_multiple": 1.11,
-   "days_held": 83
+   "drawdown_from_peak_pct": -0.52,
+   "r_multiple": 1.39,
+   "days_held": 84
+  },
+  {
+   "symbol": "KRISHANA",
+   "batch": "Batch 2",
+   "dropped_from_watchlist": false,
+   "watchlist_note": null,
+   "signal_date": "2026-10-09",
+   "entry_date": "2026-10-10",
+   "entry_price": 197.11,
+   "latest_price": 245.14,
+   "latest_date": "2026-12-17",
+   "current_stop": 229.68,
+   "peak_price": 255.8,
+   "prob": 0.7927,
+   "unrealized_pct": 24.37,
+   "day_change_pct": 0.27,
+   "stop_distance_pct": 6.31,
+   "locked_pct": 16.52,
+   "risk_state": "Profit locked",
+   "drawdown_from_peak_pct": -4.17,
+   "r_multiple": 1.74,
+   "days_held": 68
   },
   {
    "symbol": "VIJAYA",
@@ -108,19 +108,19 @@
    "signal_date": "2026-11-18",
    "entry_date": "2026-11-19",
    "entry_price": 1533.6,
-   "latest_price": 1568.8,
-   "latest_date": "2026-12-16",
+   "latest_price": 1565.3,
+   "latest_date": "2026-12-17",
    "current_stop": 1489.07,
    "peak_price": 1659.7,
    "prob": 0.6625,
-   "unrealized_pct": 2.3,
-   "day_change_pct": -3.89,
-   "stop_distance_pct": 5.08,
+   "unrealized_pct": 2.07,
+   "day_change_pct": 0.3,
+   "stop_distance_pct": 4.87,
    "locked_pct": -2.9,
    "risk_state": "At risk",
-   "drawdown_from_peak_pct": -5.48,
-   "r_multiple": 0.15,
-   "days_held": 27
+   "drawdown_from_peak_pct": -5.69,
+   "r_multiple": 0.14,
+   "days_held": 28
   }
  ],
  "live": {
@@ -1130,10 +1130,19 @@
     "signals_taken": 0,
     "exits": 0,
     "open_positions": 3
+   },
+   {
+    "date": "2026-12-17",
+    "scanned": 156,
+    "errors": 0,
+    "triggers": 0,
+    "signals_taken": 0,
+    "exits": 0,
+    "open_positions": 3
    }
   ],
-  "total_runs": 107,
-  "logged_runs": 85,
+  "total_runs": 108,
+  "logged_runs": 86,
   "first_run": "2026-06-29",
   "total_triggers": 61,
   "total_taken": 5,
@@ -1290,8 +1299,8 @@
     "close_price": 1087.2
    }
   ],
-  "last_run": "2026-12-16",
-  "last_run_utc": "2026-12-16T06:24:29Z"
+  "last_run": "2026-12-17",
+  "last_run_utc": "2026-12-17T18:15:49Z"
  },
  "integrity": [
   {
