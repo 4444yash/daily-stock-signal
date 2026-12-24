@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-23",
   "note": "Runs marked `seeded` were reconstructed from git history and carry only the date and open-position count.",
   "runs": [
     {
@@ -2715,6 +2715,20 @@
     {
       "date": "2026-12-21",
       "run_at_utc": "2026-12-23T19:30:47Z",
+      "universe": 158,
+      "scanned": 156,
+      "skipped": 2,
+      "errors": 0,
+      "triggers": 0,
+      "signals_taken": 0,
+      "exits": 0,
+      "open_positions": 3,
+      "corporate_actions": [],
+      "triggers_detail": []
+    },
+    {
+      "date": "2026-12-23",
+      "run_at_utc": "2026-12-24T19:27:39Z",
       "universe": 158,
       "scanned": 156,
       "skipped": 2,
