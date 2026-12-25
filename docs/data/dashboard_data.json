@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-24T19:27:39Z",
- "as_of": "2026-12-23",
+ "generated_at_utc": "2026-12-25T19:14:51Z",
+ "as_of": "2026-12-24",
  "config": {
   "prob_threshold": 0.65,
   "cost_pct": 0.15,
@@ -1166,15 +1166,30 @@
     "signals_taken": 0,
     "exits": 0,
     "open_positions": 3
+   },
+   {
+    "date": "2026-12-24",
+    "scanned": 156,
+    "errors": 0,
+    "triggers": 1,
+    "signals_taken": 0,
+    "exits": 0,
+    "open_positions": 3
    }
   ],
-  "total_runs": 111,
-  "logged_runs": 89,
+  "total_runs": 112,
+  "logged_runs": 90,
   "first_run": "2026-06-29",
-  "total_triggers": 61,
+  "total_triggers": 62,
   "total_taken": 5,
-  "gate_pass_rate": 8.2,
+  "gate_pass_rate": 8.1,
   "recent_rejected": [
+   {
+    "symbol": "AEROFLEX",
+    "date": "2026-12-24",
+    "prob": 0.0241,
+    "close_price": 531.1
+   },
    {
     "symbol": "GOLDIAM",
     "date": "2026-12-15",
@@ -1318,16 +1333,10 @@
     "date": "2026-09-22",
     "prob": 0.2878,
     "close_price": 883.55
-   },
-   {
-    "symbol": "CFF",
-    "date": "2026-09-18",
-    "prob": 0.032,
-    "close_price": 1087.2
    }
   ],
-  "last_run": "2026-12-23",
-  "last_run_utc": "2026-12-24T19:27:39Z"
+  "last_run": "2026-12-24",
+  "last_run_utc": "2026-12-25T19:14:50Z"
  },
  "integrity": [
   {
