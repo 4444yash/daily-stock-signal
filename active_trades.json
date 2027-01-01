@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "trades": [
     {
       "symbol": "KRISHANA",
@@ -11,10 +11,10 @@
       "entry_price": 197.11000061035156,
       "current_stop": 238.87100982666016,
       "initial_stop": 169.53900299072265,
-      "latest_price": 256.04,
-      "latest_date": "2026-12-31",
+      "latest_price": 257.75,
+      "latest_date": "2027-01-01",
       "peak_price": 262.9800109863281,
-      "prev_price": 250.02999877929688
+      "prev_price": 256.0400085449219
     },
     {
       "symbol": "PGIL",
@@ -26,10 +26,10 @@
       "entry_price": 1300.800048828125,
       "current_stop": 1531.489990234375,
       "initial_stop": 1054.4800170898438,
-      "latest_price": 1666.1,
-      "latest_date": "2026-12-31",
+      "latest_price": 1707.2,
+      "latest_date": "2027-01-01",
       "peak_price": 1817.0,
-      "prev_price": 1698.300048828125
+      "prev_price": 1666.0999755859375
     },
     {
       "symbol": "VIJAYA",
@@ -41,10 +41,10 @@
       "entry_price": 1533.5999755859375,
       "current_stop": 1489.0699951171875,
       "initial_stop": 1301.5199829101562,
-      "latest_price": 1595.1,
-      "latest_date": "2026-12-31",
+      "latest_price": 1579.1,
+      "latest_date": "2027-01-01",
       "peak_price": 1659.699951171875,
-      "prev_price": 1534.199951171875
+      "prev_price": 1595.0999755859375
     }
   ]
 }
